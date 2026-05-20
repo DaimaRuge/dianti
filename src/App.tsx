@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import type { ElevatorStatus } from './types';
-import { FLOOR_DATA, SAFETY_TIPS } from './types';
+import { BASE_FLOOR_DATA as FLOOR_DATA, SAFETY_TIPS } from './types';
 import './App.css';
 
 const App: React.FC = () => {
